@@ -1,21 +1,23 @@
-MIT License
+END USER LICENSE AGREEMENT (EULA)
+Project: Diabolical Mailbox
+Copyright (c) 2026 izzer000. All rights reserved.
 
-Copyright (c) 2026 izzer000
+1. GRANT OF LICENSE
+The Author (izzer000) grants you a free, non-exclusive, non-transferable, revocable license to download, install, and run this software ("the Game") on your personal devices for personal, non-commercial entertainment purposes only.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. MODIFICATIONS AND USER-GENERATED CONTENT
+The Game provides an official modding interface via the designated "mods" directory. 
+- You ARE PERMITTED to create, use, and distribute custom modifications ("Mods") exclusively through the provided "mods" folder and its documented dependencies/APIs.
+- Your Mods must not contain malicious code, infringe upon third-party copyrights, or bypass the Game's core security mechanisms.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. STRICT RESTRICTIONS
+Except as expressly permitted in Section 2, you MAY NOT:
+- Decompile, disassemble, decrypt, reverse-engineer, or attempt to derive the source code or encrypted assets of the Game.
+- Modify, patch, or alter the core executable files, encrypted archives, or engine libraries outside the "mods" directory.
+- Sell, rent, lease, sublicense, or commercially exploit the Game or any part of it without prior written consent from the Author.
+- Redistribute modified versions of the core Game client. You may share links to the official repository or distribute standalone Mod files intended for the "mods" folder.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+4. DISCLAIMER OF WARRANTY
+The Game is provided "AS IS" (including Alpha and Beta builds), without warranty of any kind, express or implied. The Author is not liable for any damages, data loss, or issues arising from the use of the Game or third-party Mods.
+
+By downloading, installing, or running Diabolical Mailbox, you agree to be bound by the terms of this Agreement.
